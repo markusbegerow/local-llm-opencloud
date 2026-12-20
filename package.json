@@ -2,8 +2,11 @@
   "name": "local-llm-opencloud",
   "version": "1.0.0",
   "description": "Integrate Local LLMs (Ollama, LM Studio) into OpenCloud for AI-powered assistance",
-  "license": "GPL-2.0",
-  "author": "OpenCloud",
+  "license": "MIT",
+    "author": {
+    "name": "Markus Begerow",
+    "url": "https://www.markus-begerow.de/"
+  },
   "private": true,
   "homepage": "https://github.com/markusbegerow/local-llm-opencloud",
   "type": "module",
