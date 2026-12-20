@@ -284,7 +284,14 @@ If you've already configured CSP and are still having issues:
 
 ## License
 
-This project is licensed under the **GPL-2.0** License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
+
+Copyright © 2025-2026 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party dependencies and OpenCloud components
+remain subject to their respective licenses.
 
 ## Support
 
